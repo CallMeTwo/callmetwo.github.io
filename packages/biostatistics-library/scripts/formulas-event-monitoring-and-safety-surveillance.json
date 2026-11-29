@@ -1,0 +1,7 @@
+[
+  {"label": "The expected events per batch: the batch size times the baseline event rate under no effect", "tex": "E = m \\times p_0"},
+  {"label": "The naive batch statistic: observed events minus expected events divided by the square root of the expected events", "tex": "z_{\\text{batch}} = \\frac{C - E}{\\sqrt{E}}"},
+  {"label": "The CUSUM statistic: after each batch the running total adds observed minus expected events and resets to zero whenever it would fall below zero", "tex": "S_t = \\max\\!\\big(0,\\; S_{t-1} + C_t - E\\big)"},
+  {"label": "The alarm rule: raise the safety signal the first time the running total reaches or exceeds the alarm threshold H", "tex": "\\text{alarm when } S_t \\ge H"},
+  {"label": "The proportional reporting ratio: the share of all reports naming the event of interest for the drug of interest divided by that share for all other drugs", "tex": "\\mathrm{PRR} = \\frac{a\\,/\\,(a+b)}{c\\,/\\,(c+d)}"}
+]

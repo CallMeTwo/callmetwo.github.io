@@ -122,6 +122,7 @@ const availableTopicPages = new Set([
   'survival/repeated-measurement',
   'survival/cox-proportional-hazards-model',
   'practice/reproducible-workflows',
+  'practice/event-monitoring-and-safety-surveillance',
   'describing-data/quantiles-and-the-interquartile-range',
   'describing-data/mean-median-and-mode',
   'regression/interaction-and-effect-modification',
