@@ -1,0 +1,22 @@
+[
+  {
+    "label": "The Euclidean distance between two patients: d of x and x prime equals the square root of the sum over all features j of the quantity x sub j minus x prime sub j squared",
+    "tex": "d(\\mathbf{x},\\mathbf{x}')=\\sqrt{\\textstyle\\sum_{j=1}^{p}\\left(x_j-x_j'\\right)^{2}}"
+  },
+  {
+    "label": "Standardising a feature before measuring distance: z sub j equals the feature value x sub j minus the feature mean, divided by the feature standard deviation",
+    "tex": "z_j=\\frac{x_j-\\bar{x}_j}{s_j}"
+  },
+  {
+    "label": "The k-nearest-neighbour classifier: y hat is the most frequent class among the k training patients nearest to the query",
+    "tex": "\\hat{y}=\\operatorname{mode}\\left\\{y_{(1)},\\;y_{(2)},\\;\\dots,\\;y_{(k)}\\right\\}"
+  },
+  {
+    "label": "The k-nearest-neighbour average: y hat equals one over k times the sum of the outcomes y of the k nearest training patients",
+    "tex": "\\hat{y}=\\frac{1}{k}\\sum_{i=1}^{k}y_{(i)}"
+  },
+  {
+    "label": "The Cover-Hart bound: the long-run error of the nearest-neighbour rule is at most twice the error of the best possible decision rule",
+    "tex": "L_{\\mathrm{1NN}}\\;\\le\\;2\\,L^{*}\\left(1-\\tfrac{1}{M}\\right)\\;\\le\\;2\\,L^{*}"
+  }
+]

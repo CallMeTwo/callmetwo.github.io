@@ -132,6 +132,7 @@ const availableTopicPages = new Set([
   'machine-learning/random-forests',
   'practice/reporting-and-interpreting-results',
   'regression/model-validation-and-overfitting',
+  'machine-learning/k-nearest-neighbors',
 ])
 
 // Flatten the old hierarchy into a topic directory. Former section and group
