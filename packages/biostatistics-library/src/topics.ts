@@ -133,6 +133,7 @@ const availableTopicPages = new Set([
   'practice/reporting-and-interpreting-results',
   'regression/model-validation-and-overfitting',
   'machine-learning/k-nearest-neighbors',
+  'describing-data/scatter-plots-and-relationships',
 ])
 
 // Flatten the old hierarchy into a topic directory. Former section and group

@@ -1,0 +1,22 @@
+[
+  {
+    "label": "The Pearson correlation: r equals the sum of the products of the deviations from the two means, divided by the square root of the sum of squared deviations of x times the sum of squared deviations of y",
+    "tex": "r=\\frac{\\sum_{i=1}^{n}\\left(x_i-\\bar{x}\\right)\\left(y_i-\\bar{y}\\right)}{\\sqrt{\\sum_{i=1}^{n}\\left(x_i-\\bar{x}\\right)^{2}}\\;\\sqrt{\\sum_{i=1}^{n}\\left(y_i-\\bar{y}\\right)^{2}}}"
+  },
+  {
+    "label": "The covariance of x and y: the average over all patients of the product of the deviation of x from its mean and the deviation of y from its mean",
+    "tex": "\\operatorname{cov}(x,y)=\\frac{1}{n}\\sum_{i=1}^{n}\\left(x_i-\\bar{x}\\right)\\left(y_i-\\bar{y}\\right)"
+  },
+  {
+    "label": "The coefficient of determination: R squared equals one minus the residual sum of squares divided by the total sum of squares",
+    "tex": "R^{2}=1-\\frac{\\mathrm{SSE}}{\\mathrm{SST}}"
+  },
+  {
+    "label": "The least-squares line: y hat equals the intercept plus the slope times x, where the slope is the sum of the cross-products of the deviations divided by the sum of squared deviations of x",
+    "tex": "\\hat{y}=a+b\\,x,\\qquad b=\\frac{\\sum_{i=1}^{n}\\left(x_i-\\bar{x}\\right)\\left(y_i-\\bar{y}\\right)}{\\sum_{i=1}^{n}\\left(x_i-\\bar{x}\\right)^{2}}"
+  },
+  {
+    "label": "The Spearman rank correlation for data without tied ranks: rho equals one minus six times the sum of the squared rank differences, divided by n times n squared minus one",
+    "tex": "\\rho=1-\\frac{6\\sum_{i=1}^{n}d_i^{2}}{n\\left(n^{2}-1\\right)}"
+  }
+]
