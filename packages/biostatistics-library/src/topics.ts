@@ -110,6 +110,7 @@ const availableTopicPages = new Set([
   'foundations/what-is-biostatistics',
   'foundations/categorical-and-numerical-data',
   'foundations/scales-of-measurement',
+  'probability/binomial-and-poisson-distributions',
   'probability/sampling-distributions-and-the-central-limit-theorem',
   'probability/normal-distribution',
   'study-design/propensity-matching',

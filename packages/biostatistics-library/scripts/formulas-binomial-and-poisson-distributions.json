@@ -1,0 +1,26 @@
+[
+  {
+    "label": "The binomial probability mass function: the probability that X equals k equals the binomial coefficient n choose k times p to the power k times the quantity one minus p to the power n minus k",
+    "tex": "P(X=k)=\\\\binom{n}{k}\\\\,p^{k}\\\\,(1-p)^{\\\\,n-k}"
+  },
+  {
+    "label": "The binomial coefficient: n choose k equals n factorial divided by the product of k factorial and the quantity n minus k factorial",
+    "tex": "\\\\binom{n}{k}=\\\\frac{n!}{k!\\\\,(n-k)!}"
+  },
+  {
+    "label": "Binomial centre and spread: the mean is n times p and the variance is n times p times the quantity one minus p, which is always below the mean",
+    "tex": "\\\\operatorname{E}[X]=np,\\\\qquad \\\\operatorname{Var}(X)=np(1-p)<np"
+  },
+  {
+    "label": "The Poisson probability mass function: the probability that X equals k equals e to the minus lambda times lambda to the power k divided by k factorial",
+    "tex": "P(X=k)=e^{-\\\\lambda}\\\\,\\\\frac{\\\\lambda^{k}}{k!}"
+  },
+  {
+    "label": "The Poisson signature: the mean and the variance are both equal to lambda",
+    "tex": "\\\\operatorname{E}[X]=\\\\operatorname{Var}(X)=\\\\lambda"
+  },
+  {
+    "label": "The Poisson limit of the binomial: as n grows with the mean n times p held fixed at lambda, the probability of zero events in n trials tends to e to the minus lambda",
+    "tex": "\\\\left(1-\\\\frac{\\\\lambda}{n}\\\\right)^{\\\\!n}\\\\;\\\\longrightarrow\\\\;e^{-\\\\lambda}"
+  }
+]
