@@ -136,7 +136,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
           <table>
             <thead><tr><th scope="col">x</th><th scope="col">y</th><th scope="col">fit</th><th scope="col">residual</th></tr></thead>
             <tbody>
-              <tr><td>4</td><td>3</td><td>3.069</td><td>−0.069</td></tr>
+              <tr><td>4</td><td>3</td><td>3.068</td><td>−0.068</td></tr>
               <tr><td>10</td><td>7</td><td>6.209</td><td>+0.791</td></tr>
               <tr><td>5</td><td>4</td><td>3.592</td><td>+0.408</td></tr>
               <tr><td>15</td><td>9</td><td>8.826</td><td>+0.174</td></tr>
@@ -165,7 +165,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
           <p>Verdict: with n = 8, one point is 12.5 % of the data. <strong>Report the scatter plot, identify the point, show r with and without it — never silently delete it.</strong></p>
 
           <h3>Anscombe’s quartet — the historical punchline</h3>
-          <p><a href="#ref-anscombe1973">Anscombe (1973)</a> published four data sets constructed so that, to 3 decimal places in every set: mean x = 9.00, var x = 11.0, mean y = 7.50, var y = 4.12, r = 0.816, fitted line ŷ = 3.00 + 0.50x — while the four plots show, respectively, a line with noise; a clean curve; a line with one leverage point; and a vertical stack of x’s with one detached point. Same summaries, four different realities. Recomputation (population-variance convention; the 11.0/4.12 row uses the sample convention): all four r ∈ [0.8162, 0.8165], slopes 0.4997–0.5001, intercepts 3.0001–3.0025. The two decisive facts: dropping the single leverage point from the THIRD set lifts r from 0.816 to <strong>0.999997</strong> (slope 0.345 — the “line” was being steered by one point); in the FOURTH set, removing the detached point makes r <strong>UNDEFINED</strong> — every remaining x is identical, zero variance, the correlation formula divides by zero. One point either manufactures or destroys the entire correlation. (The four data sets themselves are not reproduced here; the summary row above is the verified content.)</p>
+          <p><a href="#ref-anscombe1973">Anscombe (1973)</a> published four data sets whose summary statistics, rounded to 2 decimal places in Anscombe's own table, are identical: mean x = 9.00, var x = 11.0, mean y = 7.50, var y = 4.12, r = 0.816, fitted line ŷ = 3.00 + 0.50x — while the four plots show, respectively, a line with noise; a clean curve; a line with one leverage point; and a vertical stack of x’s with one detached point. Same summaries, four different realities. Recomputation (variances use the sample convention; r and the fitted line are convention-free): all four r ∈ [0.8162, 0.8165] at 4 dp, slopes 0.4997–0.5001, intercepts 3.0001–3.0025. The two decisive facts: dropping the single leverage point from the THIRD set lifts r from 0.816 to <strong>0.999997</strong> (slope 0.345 — the “line” was being steered by one point); in the FOURTH set, removing the detached point makes r <strong>UNDEFINED</strong> — every remaining x is identical, zero variance, the correlation formula divides by zero. One point either manufactures or destroys the entire correlation. (The four data sets themselves are not reproduced here; the summary row above is the verified content.)</p>
         </section>
 
         <section id="takeaways">
