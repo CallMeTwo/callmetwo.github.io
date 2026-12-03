@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Sample size per group for a two-sided two-sample test of means: n equals 2 times the quantity z-sub-1-minus-alpha-over-2 plus z-sub-1-minus-beta, squared, divided by d squared",
+    "tex": "n = \\frac{2\\left(z_{1-\\alpha/2} + z_{1-\\beta}\\right)^2}{d^2}"
+  },
+  {
+    "label": "Power of the two-sided two-sample z-test: Power equals Phi open d times the square root of n over 2 close minus z-sub-1-minus-alpha-over-2 close, plus Phi open minus d times the square root of n over 2 close minus z-sub-1-minus-alpha-over-2 close",
+    "tex": "\\text{Power} = \\Phi\\!\\left(d\\sqrt{n/2} - z_{1-\\alpha/2}\\right) + \\Phi\\!\\left(-d\\sqrt{n/2} - z_{1-\\alpha/2}\\right)"
+  },
+  {
+    "label": "Minimum detectable effect at power 1-minus-beta: d-sub-MDE equals the quantity z-sub-1-minus-alpha-over-2 plus z-sub-1-minus-beta close, times the square root of 2 over n",
+    "tex": "d_{\\text{MDE}} = \\left(z_{1-\\alpha/2} + z_{1-\\beta}\\right)\\sqrt{\\frac{2}{n}}"
+  },
+  {
+    "label": "The 16-over-d-squared rule of thumb: at two-sided alpha equals 0.05 and 80 percent power, the required sample size per group is approximately 16 divided by d squared",
+    "tex": "n \\approx \\frac{16}{d^{2}}"
+  },
+  {
+    "label": "Standardized effect size (Cohen's d): d equals the difference between the two population means divided by the common standard deviation",
+    "tex": "d = \\frac{\\mu_1 - \\mu_2}{\\sigma}"
+  }
+]
