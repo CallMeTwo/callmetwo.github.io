@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Conditional probability: P of A given B equals P of A intersect B divided by P of B, with P of B greater than zero",
+    "tex": "P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)},\\qquad P(B)>0"
+  },
+  {
+    "label": "Multiplication rule: P of A intersect B equals P of A given B times P of B",
+    "tex": "P(A \\cap B) = P(A \\mid B)\\,P(B)"
+  },
+  {
+    "label": "Independence: A and B are independent exactly when P of A given B equals P of A, equivalently P of A intersect B equals P of A times P of B",
+    "tex": "P(A \\mid B) = P(A) \\iff P(A \\cap B) = P(A)\\,P(B)"
+  },
+  {
+    "label": "Bayes theorem: P of disease given positive equals P of positive given disease times P of disease, divided by P of positive given disease times P of disease plus P of positive given no disease times P of no disease",
+    "tex": "P(D \\mid +) = \\frac{P(+ \\mid D)\\,P(D)}{P(+ \\mid D)\\,P(D) + P(+ \\mid \\neg D)\\,P(\\neg D)}"
+  },
+  {
+    "label": "Positive predictive value: PPV equals sensitivity times prevalence divided by sensitivity times prevalence plus one minus specificity times one minus prevalence",
+    "tex": "\\text{PPV} = \\frac{\\mathrm{Se}\\times p}{\\mathrm{Se}\\times p + (1-\\mathrm{Sp})\\times(1-p)}"
+  }
+]
