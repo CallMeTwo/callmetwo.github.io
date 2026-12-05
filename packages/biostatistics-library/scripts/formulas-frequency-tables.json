@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Proportion: the share of the category is its count divided by the total number of observations.",
+    "tex": "p_{j} = \\dfrac{n_{j}}{n}"
+  },
+  {
+    "label": "Percentage: the proportion multiplied by one hundred.",
+    "tex": "\\%\text{ of the category} = 100 \\times p_{j} = 100 \\times \\dfrac{n_{j}}{n}"
+  },
+  {
+    "label": "Denominator rule: percentages of a complete subset use the complete-case count n minus m as the base.",
+    "tex": "\\%_{j}^{\\text{complete}} = 100 \\times \\dfrac{n_{j}}{\\left( n - m \\right)}"
+  },
+  {
+    "label": "Valid percent: the count divided by the number of non-missing responses, multiplied by one hundred.",
+    "tex": "\\text{valid }\\%_{j} = 100 \\times \\dfrac{n_{j}}{n_{\\text{valid}}}"
+  }
+]

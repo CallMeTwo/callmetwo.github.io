@@ -116,6 +116,7 @@ const availableTopicPages = new Set([
   'study-design/propensity-matching',
   'study-design/sample-size-and-statistical-power',
   'probability/conditional-probability-and-independence',
+  'describing-data/frequency-tables',
   'study-design/bias-and-confounding',
   'clinical-research/health-economic-evaluation',
   'clinical-research/decision-curve-analysis',
