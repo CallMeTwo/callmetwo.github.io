@@ -121,7 +121,7 @@ P(H0 | equal priors) = 1/(1 + 15.6) = 0.060</pre>
             </tbody>
           </table>
           <p>The same audit finding moves a skeptic who was 90% confident nothing changed to only <strong>63%</strong> confident the rate has risen — evidence is on a continuum, not a binary.</p>
-          <p><strong>Conjugate update.</strong> A Beta(2, 8) prior (“10 pseudo-observations, 2 readmissions”) with x = 24 of n = 100 gives posterior Beta(26, 84): mean 26/110 = <strong>0.236</strong>, mode <strong>0.231</strong>, 95% CrI <strong>[0.162, 0.320]</strong> — sitting slightly inside the Wilson interval because the prior pulls the raw 24/100 = 0.24 toward 0.20.</p>
+          <p><strong>Conjugate update.</strong> A Beta(2, 8) prior (“10 pseudo-observations, 2 readmissions”) with x = 24 of n = 100 gives posterior Beta(26, 84): mean 26/110 = <strong>0.236</strong>, mode <strong>0.231</strong>, 95% CrI <strong>[0.162, 0.320]</strong> — pulled toward the prior’s centre: its upper end sits inside the Wilson limit while its lower end slips slightly below it, because the prior pulls the raw 24/100 = 0.24 toward 0.20.</p>
           <p><strong>The teaching contrast.</strong> p = 0.0119 is NOT “the probability that nothing changed is 1.2%.” Under equal priors that probability is 1/(1 + 15.6) = <strong>0.060</strong> — five times larger. The p-value and P(H₀ | data) differ by a factor of five on identical data, and that gap is the whole lesson.</p>
         </section>
 
@@ -325,7 +325,7 @@ P(H0 | equal priors) = 1/(1 + 15.6) = 0.060</pre>
         document.getElementById('lab-weight').textContent = d.priorWeightPct.toFixed(0) + '%'
         // status honesty
         if (d.s === 0) {
-          statusEl.textContent = 'The prior is uniform: Beta(1,1) adds no information, so the posterior is the pure likelihood result — mean (x+1)/(N+2), and the credible interval matches the Wilson interval to within a grid step. This is the flat-prior case, not an assumption-free analysis.'
+          statusEl.textContent = 'The prior is uniform: Beta(1,1) adds no information, so the posterior is the pure likelihood result — mean (x+1)/(N+2), and the credible interval matches the Wilson interval closely, typically within a few grid steps (with the largest gaps when x sits near 0 or N, where Wilson’s normal approximation itself degrades). This is the flat-prior case, not an assumption-free analysis.'
         } else if (d.priorWeightPct >= 25) {
           statusEl.textContent = 'The prior contributes ' + d.priorWeightPct.toFixed(0) + '% of the total evidence weight (s = ' + d.s + ' pseudo-observations against N = ' + d.N + ' real ones); the posterior mean is pulled toward the prior mean ' + d.priorMean.toFixed(2) + '. The data still speak, but less loudly.'
         } else {
