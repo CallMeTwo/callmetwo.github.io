@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Bayes theorem: the posterior is proportional to the likelihood multiplied by the prior.",
+    "tex": "p(\\theta \\mid \\text{data}) \\;\\propto\\; L(\\theta \\mid \\text{data}) \\times p(\\theta)"
+  },
+  {
+    "label": "Conjugate update: a beta prior with x successes in n trials gives a beta posterior with the counts added.",
+    "tex": "\\theta \\mid x \\sim \\mathrm{Beta}(a_{0} + x,\\; b_{0} + n - x)"
+  },
+  {
+    "label": "Odds form of Bayes theorem: posterior odds equal prior odds times the likelihood ratio.",
+    "tex": "\\frac{P(H_{1} \\mid \\text{data})}{P(H_{0} \\mid \\text{data})} \\;=\\; \\underbrace{\\frac{P(H_{1})}{P(H_{0})}}_{\\text{prior odds}} \\times \\underbrace{\\frac{L(H_{1})}{L(H_{0})}}_{\\text{likelihood ratio}}"
+  },
+  {
+    "label": "One-sided p-value: the probability, assuming the null proportion, of results at least as extreme as observed.",
+    "tex": "p\\text{-value} \\;=\\; \\sum_{k=x}^{n} \\binom{n}{k} p_{0}^{k} (1 - p_{0})^{n-k}"
+  },
+  {
+    "label": "Bayes factor for two simple hypotheses: the likelihood ratio of the alternative over the null.",
+    "tex": "BF \\;=\\; \\frac{L(p_{1})}{L(p_{0})} \\;=\\; \\frac{p_{1}^{x}(1-p_{1})^{n-x}}{p_{0}^{x}(1-p_{0})^{n-x}}"
+  }
+]

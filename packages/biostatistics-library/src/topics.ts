@@ -137,6 +137,7 @@ const availableTopicPages = new Set([
   'practice/reporting-and-interpreting-results',
   'regression/model-validation-and-overfitting',
   'machine-learning/k-nearest-neighbors',
+  'inference/frequentist-and-bayesian-inference',
   'describing-data/scatter-plots-and-relationships',
 ])
 
