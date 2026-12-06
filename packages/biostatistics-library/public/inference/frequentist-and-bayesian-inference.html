@@ -172,7 +172,7 @@ P(H0 | equal priors) = 1/(1 + 15.6) = 0.060</pre>
                 <p id="lab-status" class="lab-status" role="status" aria-live="polite">Move a slider — the posterior, credible interval, and plot update.</p>
               </div>
             </div>
-            <p class="sim-caveat">A mode of “—” is honest bookkeeping: the beta mode (a−1)/(a+b−2) does not exist when a ≤ 1 or b ≤ 1 (the density piles up on an endpoint), and the prior mode is only meaningful once s ≥ 5. The CrI is a grid approximation accurate to about ±0.001; it is labelled as such wherever it appears. At s = 0 the prior is uniform and the posterior is the pure likelihood result — the CrI and Wilson interval then agree to within a grid step. The posterior never “proves” anything: it is a probability statement conditional on the model and the prior you chose.</p>
+            <p class="sim-caveat">A mode of “—” is honest bookkeeping: the beta mode (a−1)/(a+b−2) does not exist when a ≤ 1 or b ≤ 1 (the density piles up on an endpoint), and the prior mode is only meaningful once s ≥ 5. The CrI is a grid approximation accurate to about ±0.001; it is labelled as such wherever it appears. At s = 0 the prior is uniform and the posterior is the pure likelihood result — the CrI and Wilson interval then agree closely, typically within a few grid steps, with the largest gaps when x sits near 0 or N, where Wilson’s normal approximation itself degrades. The posterior never “proves” anything: it is a probability statement conditional on the model and the prior you chose.</p>
           </div>
         </section>
 
