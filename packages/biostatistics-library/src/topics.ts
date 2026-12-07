@@ -139,6 +139,7 @@ const availableTopicPages = new Set([
   'machine-learning/k-nearest-neighbors',
   'inference/frequentist-and-bayesian-inference',
   'describing-data/scatter-plots-and-relationships',
+  'foundations/data-quality-and-coding',
 ])
 
 // Flatten the old hierarchy into a topic directory. Former section and group

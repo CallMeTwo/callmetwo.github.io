@@ -1,0 +1,8 @@
+[
+  { "label": "Record-level validity: V equals records passing all checks divided by total records", "tex": "V = \\dfrac{\\text{records passing all checks}}{\\text{total records}}" },
+  { "label": "Data quality index: DQI equals one minus the sum of the error rate and the missingness rate", "tex": "\\mathrm{DQI} = 1 - (p_{\\text{error}} + p_{\\text{missing}})" },
+  { "label": "Coding error rate: p error equals the number of erroneous records divided by N", "tex": "p_{\\text{error}} = \\dfrac{n_{\\text{error}}}{N}" },
+  { "label": "Missingness rate: p missing equals records with no usable value divided by N", "tex": "p_{\\text{missing}} = \\dfrac{n_{\\text{missing}}}{N}" },
+  { "label": "Complete-case mean: mu hat subscript CC equals the sum of observed values divided by the number of observed records", "tex": "\\hat{\\mu}_{\\text{CC}} = \\dfrac{1}{n_{\\text{obs}}} \\sum_{i \\in \\text{obs}} x_i" },
+  { "label": "Bias of the analysed estimate: bias equals mu hat analysed minus mu true", "tex": "\\text{bias} = \\hat{\\mu}_{\\text{analysed}} - \\mu_{\\text{true}}" }
+]
