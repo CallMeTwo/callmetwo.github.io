@@ -121,6 +121,7 @@ const availableTopicPages = new Set([
   'clinical-research/health-economic-evaluation',
   'clinical-research/decision-curve-analysis',
   'machine-learning/multilayer-perceptrons',
+  'machine-learning/neural-networks-for-health-data',
   'survival/markov-models',
   'survival/generalized-estimating-equations',
   'survival/repeated-measurement',

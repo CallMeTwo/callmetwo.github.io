@@ -1,0 +1,22 @@
+[
+  {
+    "label": "A neuron computes z equals b plus the sum over i of w sub i times x sub i, then applies an activation: a equals sigma of z",
+    "tex": "z = b + \\\\sum_{i} w_i x_i, \\\\qquad a = \\\\sigma(z)"
+  },
+  {
+    "label": "The sigmoid activation: sigma of z equals 1 divided by 1 plus e to the power minus z — it squashes any real number into the open interval between 0 and 1",
+    "tex": "\\\\sigma(z) = \\\\frac{1}{1 + e^{-z}}"
+  },
+  {
+    "label": "Binary cross-entropy loss: L equals minus 1 over n times the sum over i of y sub i times ln a sub i plus open paren 1 minus y sub i close paren times ln open paren 1 minus a sub i close paren",
+    "tex": "L = -\\\\frac{1}{n} \\\\sum_{i} \\\\left[ y_i \\\\ln a_i + (1 - y_i)\\\\, \\\\ln(1 - a_i) \\\\right]"
+  },
+  {
+    "label": "Gradient-descent update: each weight w becomes w minus eta times the partial derivative of L with respect to w, where eta is the learning rate",
+    "tex": "w \\\\leftarrow w - \\\\eta \\\\, \\\\frac{\\\\partial L}{\\\\partial w}"
+  },
+  {
+    "label": "Backpropagation is the chain rule: for the output layer dL dz equals dL da times a open paren 1 minus a close paren because the derivative of the sigmoid is a times open paren 1 minus a close paren",
+    "tex": "\\\\frac{\\\\partial L}{\\\\partial z} = \\\\frac{\\\\partial L}{\\\\partial a} \\\\cdot a(1 - a)"
+  }
+]
