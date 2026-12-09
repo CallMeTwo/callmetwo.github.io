@@ -137,6 +137,7 @@ const availableTopicPages = new Set([
   'machine-learning/random-forests',
   'practice/reporting-and-interpreting-results',
   'regression/model-validation-and-overfitting',
+  'survival/spatiotemporal-analysis',
   'machine-learning/k-nearest-neighbors',
   'inference/frequentist-and-bayesian-inference',
   'describing-data/scatter-plots-and-relationships',

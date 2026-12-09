@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Euclidean distance between case i at location open paren x sub i comma y sub i close paren and case j at open paren x sub j comma y sub j close paren: d sub ij equals the square root of open paren x sub i minus x sub j close paren squared plus open paren y sub i minus y sub j close paren squared",
+    "tex": "d_{ij}=\\sqrt{(x_i-x_j)^2+(y_i-y_j)^2}"
+  },
+  {
+    "label": "The Knox table: n sub s pairs that are space-close, n sub t pairs that are time-close, X equals n sub s t pairs close in both, out of open paren n choose 2 close paren total case pairs",
+    "tex": "\\begin{array}{c|cc|c} & \\text{time close} & \\text{time far} & \\\\ \\hline \\text{space close} & n_{st}=X & n_s-n_{st} & n_s \\\\ \\text{space far} & n_t-n_{st} & n_{\\infty} & n-n_s \\\\ \\hline & n_t & & n=\\binom{n}{2}\\end{array}"
+  },
+  {
+    "label": "Knox expected count under space-time independence: E equals n sub s times n sub t divided by the total number of case pairs open paren n choose 2 close paren",
+    "tex": "E=\\frac{n_s\\,n_t}{\\binom{n}{2}}"
+  },
+  {
+    "label": "Permutation p-value with B relabelings: p equals 1 plus the number of permutations whose X is at least the observed X, all divided by B plus 1",
+    "tex": "p=\\frac{1+\\#\\{\\text{permutations with } X\\ge X_{\\text{obs}}\\}}{B+1}"
+  },
+  {
+    "label": "Scan statistic idea: among all candidate windows z, maximize the likelihood ratio of an elevated rate inside z versus the same rate everywhere, subject to the window containing at most a fixed fraction of the population",
+    "tex": "T=\\max_{z\\in\\mathcal{Z}}\\ \\frac{L(z\\!:\\\\text{elevated inside})}{L(z\\!:\\\\text{same rate everywhere})}"
+  }
+]
