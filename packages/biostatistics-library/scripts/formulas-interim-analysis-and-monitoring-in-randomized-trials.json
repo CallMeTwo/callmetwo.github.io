@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Test statistic at look k with information fraction t sub k: Z sub k equals the estimated treatment effect divided by its standard error at look k, with Var open paren Z sub t close paren equals t and Corr open paren Z sub s comma Z sub t close paren equals the square root of open paren s divided by t close paren for s less than t",
+    "tex": "Z_k=\\frac{\\hat\\delta_k}{\\mathrm{SE}(\\hat\\delta_k)},\\qquad \\operatorname{Var}(Z_t)=t,\\qquad \\operatorname{Corr}(Z_s,Z_t)=\\sqrt{s/t}\\;(s<t)"
+  },
+  {
+    "label": "Pocock boundary: reject at look k whenever the absolute value of Z sub k reaches the same constant c for every look, where c is chosen so the overall type I error equals alpha",
+    "tex": "\\text{Pocock: reject at look }k\\iff |Z_k|\\ge c_{\\alpha},\\ \\text{same }c_{\\alpha}\\text{ at every look}"
+  },
+  {
+    "label": "O'Brien dash Fleming boundary: reject at look k whenever the absolute value of Z sub k reaches c sub alpha divided by the square root of the information fraction t sub k, so early looks demand a far larger z than the final look",
+    "tex": "\\text{OBrien-Fleming: reject at look }k\\iff |Z_k|\\ge \\frac{c_{\\alpha}}{\\sqrt{t_k}}"
+  },
+  {
+    "label": "Lan dash DeMets O'Brien dash Fleming alpha spending function: the cumulative type I error allowed by information fraction t equals 2 times open paren 1 minus Capital Phi open paren c divided by the square root of t close paren close paren, where c is the two-sided 5 percent normal critical value 1.960",
+    "tex": "\\alpha(t)=2\\left[1-\\Phi\\!\\left(\\frac{c}{\\sqrt{t}}\\right)\\right],\\qquad c=1.960"
+  },
+  {
+    "label": "Conditional power: given Z sub k equals z at information fraction t, the probability the final statistic clears boundary c equals 1 minus Capital Phi of open paren c minus square root of t times z minus Capital Delta times open paren 1 minus t close paren, all over square root of open paren 1 minus t close paren, where Capital Delta is the assumed final-analysis drift",
+    "tex": "\\mathrm{CP}=1-\\Phi\\!\\left(\\frac{c-\\sqrt{t}\\,z-\\Delta(1-t)}{\\sqrt{1-t}}\\right)"
+  }
+]

@@ -115,6 +115,7 @@ const availableTopicPages = new Set([
   'probability/normal-distribution',
   'study-design/propensity-matching',
   'study-design/sample-size-and-statistical-power',
+  'study-design/interim-analysis-and-monitoring-in-randomized-trials',
   'probability/conditional-probability-and-independence',
   'describing-data/frequency-tables',
   'study-design/bias-and-confounding',
