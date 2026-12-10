@@ -172,7 +172,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
             </tbody>
           </table>
           <p>Each row is a statement about the <em>unobserved future</em>: “trend continues” assumes the interim effect was the truth and the second half repeats it; the design-drift row keeps the protocol’s ambition; half-effect assumes the interim flattered; Δ = 0 assumes everything so far is noise — and even then, a lead this size wins about a third of the time. A futility rule keyed to CP must say which Δ it believes.</p>
-          <p><strong>Lan–DeMets OBF spending.</strong> α(t) = 2[1 − Φ(1.960/√t)] at K = 5 equally spaced looks: cumulative α allowed by look <strong>0.000012, 0.001942, 0.011396, 0.028430, 0.050000</strong> — almost nothing spent early; the budget back-loads to the final analysis. A K=5 OBF-style design is mostly futility-and-safety looks wearing an efficacy disguise.</p>
+          <p><strong>Lan–DeMets OBF spending.</strong> α(t) = 2[1 − Φ(1.960/√t)] at K = 5 equally spaced looks: cumulative α allowed by look <strong>0.0000, 0.0019, 0.0114, 0.0284, 0.0500</strong> — almost nothing spent early; the budget back-loads to the final analysis. A K=5 OBF-style design is mostly futility-and-safety looks wearing an efficacy disguise.</p>
         </section>
 
         <section id="takeaways">
@@ -269,7 +269,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
             <li id="ref-pocock1977">[2] Pocock S. Group sequential methods in the design and analysis of clinical trials. <em>Biometrika</em>. 1977;64(2):191–199. <a href="https://doi.org/10.1093/biomet/64.2.191" target="_blank" rel="noopener">doi.org/10.1093/biomet/64.2.191 ↗</a></li>
             <li id="ref-obrien1979">[3] O’Brien PC, Fleming TR. A multiple testing procedure for clinical trials. <em>Biometrics</em>. 1979;35(3):549–560. <a href="https://doi.org/10.2307/2530245" target="_blank" rel="noopener">doi.org/10.2307/2530245 ↗</a></li>
             <li id="ref-lan1983">[4] Lan KKG, DeMets DL. Discrete sequential boundaries for clinical trials. <em>Biometrika</em>. 1983;70(3):659–663. <a href="https://doi.org/10.1093/biomet/70.3.659" target="_blank" rel="noopener">doi.org/10.1093/biomet/70.3.659 ↗</a></li>
-            <li id="ref-briel2012">[5] Briel M, Meiring M, Leizaola E, et al. The dangers of stopping a trial too early. <em>J Bone Joint Surg Am</em>. 2012;94(Suppl 1):56–60. <a href="https://doi.org/10.2106/JBJS.K.01412" target="_blank" rel="noopener">doi.org/10.2106/JBJS.K.01412 ↗</a></li>
+            <li id="ref-briel2012">[5] Briel M, Bassler D, Wang AT, Guyatt GH, Montori VM. The dangers of stopping a trial too early. <em>J Bone Joint Surg Am</em>. 2012;94(Suppl 1):56–60. <a href="https://doi.org/10.2106/JBJS.K.01412" target="_blank" rel="noopener">doi.org/10.2106/JBJS.K.01412 ↗</a></li>
             <li id="ref-solidarity2021">[6] WHO Solidarity Trial Consortium. Repurposed antiviral drugs for Covid-19 — interim WHO Solidarity Trial results. <em>N Engl J Med</em>. 2021;384(6):497–511. <a href="https://doi.org/10.1056/NEJMoa2023184" target="_blank" rel="noopener">doi.org/10.1056/NEJMoa2023184 ↗</a></li>
           </ol>
           <p class="tbl-note">Background reading: the <a href="https://en.wikipedia.org/wiki/Group_sequential_analysis" target="_blank" rel="noopener">Wikipedia article on group sequential analysis ↗</a>.</p>
@@ -402,7 +402,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
         // Pinned CP convention (the pins disagree, so follow each pinned setting exactly):
         // naive/pocock use the FINAL NAIVE boundary c = 1.960 (worked-example table: 0.9342/0.6978/
         // 0.3185 at z=2.30,t=0.5); obf uses the family final boundary star (pin: K=5,t=0.2 -> 0.9152
-        // against 2.0401, where the naive-c value would be 0.9331).
+        // against 2.0401, where the naive-c value would be 0.9283).
         const cCP = fam === 'obf' ? cFinal : NAIVE
         const cp = CP(z, t, drift, cCP)
 
