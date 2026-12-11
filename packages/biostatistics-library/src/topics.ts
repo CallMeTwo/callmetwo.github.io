@@ -141,6 +141,7 @@ const availableTopicPages = new Set([
   'survival/spatiotemporal-analysis',
   'machine-learning/k-nearest-neighbors',
   'inference/frequentist-and-bayesian-inference',
+  'inference/multiple-testing',
   'describing-data/scatter-plots-and-relationships',
   'foundations/data-quality-and-coding',
 ])

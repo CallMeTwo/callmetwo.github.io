@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Family-wise error rate under independence: the probability of at least one false positive among m independent tests each run at level alpha equals 1 minus open paren 1 minus alpha close paren to the power m",
+    "tex": "\\text{FWER}=1-(1-\\alpha)^{m}"
+  },
+  {
+    "label": "Bonferroni adjustment: the adjusted p-value equals m times the raw p-value capped at one, so a test is significant at level alpha only when its raw p is at most alpha divided by m",
+    "tex": "\\tilde{p}_{\\text{bonf}}=\\min\\{1,\\;m\\,p\\}"
+  },
+  {
+    "label": "Holm step-down adjusted p-values: order the p-values from smallest to largest, multiply the k-th smallest by m minus k plus one, and run the result upward so that adjusted values never decrease as the p-values grow",
+    "tex": "\\tilde{p}_{(k)}^{\\text{Holm}}=\\max_{j\\le k}\\;\\min\\{1,(m-j+1)\\,p_{(j)}\\}"
+  },
+  {
+    "label": "Benjamini dash Hochberg step-up procedure: order the p-values, find the largest rank k for which p sub k is at most k over m times q, and declare every p-value of rank k or smaller significant",
+    "tex": "k^{*}=\\max\\{k:\\;p_{(k)}\\le \\tfrac{k}{m}\\,q\\}"
+  },
+  {
+    "label": "Benjamini dash Hochberg adjusted p-values: for each rank, scale the p-value by m over its rank and run downward from the largest p-value so adjusted values never increase as the p-values grow",
+    "tex": "\\tilde{p}_{(k)}^{\\text{BH}}=\\min_{j\\ge k}\\;\\min\\{1,\\tfrac{m}{j}\\,p_{(j)}\\}"
+  },
+  {
+    "label": "Benjamini dash Yekutieli correction factor: under arbitrary dependence the BH threshold is divided by c open paren m close paren, the sum of the reciprocals 1 over i for i from 1 to m, which is about 7.485 when m equals 1000",
+    "tex": "c(m)=\\sum_{i=1}^{m}\\frac{1}{i}\\approx 7.485\\ \\text{at }m=1000"
+  }
+]
