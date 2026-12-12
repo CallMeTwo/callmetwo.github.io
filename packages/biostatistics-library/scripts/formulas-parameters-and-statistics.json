@@ -1,0 +1,8 @@
+[
+  {"label": "Population mean: mu = (1/N) sum over i = 1 to N of x_i", "tex": "\\mu = \\frac{1}{N}\\sum_{i=1}^{N} x_i"},
+  {"label": "Population variance: sigma-squared = (1/N) sum of squared deviations (x_i - mu)^2", "tex": "\\sigma^2 = \\frac{1}{N}\\sum_{i=1}^{N}\\left(x_i - \\mu\\right)^2"},
+  {"label": "Sample mean: x-bar = (1/n) sum over i = 1 to n of x_i", "tex": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i"},
+  {"label": "Sample variance: s-squared = 1/(n-1) sum of squared deviations (x_i - x-bar)^2", "tex": "s^2 = \\frac{1}{n-1}\\sum_{i=1}^{n}\\left(x_i - \\bar{x}\\right)^2"},
+  {"label": "Standard error of the sample mean: SE(x-bar) = sigma / sqrt(n)", "tex": "\\operatorname{SE}(\\bar{x}) = \\frac{\\sigma}{\\sqrt{n}}"},
+  {"label": "Estimated standard error: SE-hat = s / sqrt(n); with a finite-population correction multiply by sqrt((N-n)/(N-1))", "tex": "\\widehat{\\operatorname{SE}}(\\bar{x}) = \\frac{s}{\\sqrt{n}}\\times\\sqrt{\\frac{N-n}{N-1}}"}
+]

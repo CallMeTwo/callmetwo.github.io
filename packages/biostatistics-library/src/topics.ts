@@ -144,6 +144,7 @@ const availableTopicPages = new Set([
   'inference/multiple-testing',
   'describing-data/scatter-plots-and-relationships',
   'foundations/data-quality-and-coding',
+  'foundations/parameters-and-statistics',
 ])
 
 // Flatten the old hierarchy into a topic directory. Former section and group
