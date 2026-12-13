@@ -1,0 +1,7 @@
+[
+  {"label": "Sample proportion: p-hat = X / n", "tex": "\\hat{p} = \\frac{X}{n}"},
+  {"label": "Standard error of the sample proportion: SE(p-hat) = square root of pi(1-pi)/n", "tex": "\\operatorname{SE}(\\hat{p}) = \\sqrt{\\frac{\\pi\\,(1-\\pi)}{n}}"},
+  {"label": "Estimated standard error of the sample proportion: SE-hat = square root of p-hat(1-p-hat)/n", "tex": "\\widehat{\\operatorname{SE}}(\\hat{p}) = \\sqrt{\\frac{\\hat{p}\\,(1-\\hat{p})}{n}}"},
+  {"label": "Wald 95% confidence interval: p-hat plus-or-minus 1.96 times SE-hat", "tex": "\\hat{p} \\pm 1.96 \\times \\widehat{\\operatorname{SE}}(\\hat{p})"},
+  {"label": "Standard error of the sample mean: SE(x-bar) = sigma / square root of n", "tex": "\\operatorname{SE}(\\bar{x}) = \\frac{\\sigma}{\\sqrt{n}}"}
+]
