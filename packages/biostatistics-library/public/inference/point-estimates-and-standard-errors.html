@@ -311,7 +311,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
         } else {
           msg += 'Expected counts n\u00b7\u03c0 = ' + e1.toFixed(1) + ' and n\u00b7(1\u2212\u03c0) = ' + e0.toFixed(1) + ' fail the \u226510 rule-of-thumb — and coverage has fallen to ' + fmt(r.cov, 4) + ': these “95%” intervals miss the truth far more often than advertised. The interval overstates your certainty; below these counts use Wilson or exact intervals.'
         }
-        if (r.mse < r.theory - 0.0005) msg += ' Note the mean estimated SE (' + fmt(r.mse, 4) + ') reads BELOW the theory line (' + fmt(r.theory, 4) + ') — the plug-in inherits the p\u0302 = 0/1 collapses.'
+        if (r.mse < r.theory - 0.0005) { msg += ' Note the mean estimated SE (' + fmt(r.mse, 4) + ') reads BELOW the theory line (' + fmt(r.theory, 4) + ')'; msg += r.deg > 0 ? ' — the plug-in inherits the p\u0302 = 0/1 collapses.' : ' — here no replicate is degenerate, so this is the concavity of √(p̂(1−p̂)) pulling SE-hat low (Jensen’s inequality), not a collapse.' }
         statusEl.textContent = msg
 
         draw(r, n, p)
