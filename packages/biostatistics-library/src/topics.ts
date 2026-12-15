@@ -142,6 +142,7 @@ const availableTopicPages = new Set([
   'machine-learning/k-nearest-neighbors',
   'inference/frequentist-and-bayesian-inference',
   'inference/multiple-testing',
+  'inference/p-values-and-significance-levels',
   'inference/point-estimates-and-standard-errors',
   'describing-data/scatter-plots-and-relationships',
   'foundations/data-quality-and-coding',

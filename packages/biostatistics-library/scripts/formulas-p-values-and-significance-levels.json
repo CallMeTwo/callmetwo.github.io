@@ -1,0 +1,6 @@
+[
+  {"label": "Test statistic for a mean with known SD: z = d / (sigma / square root of n)", "tex": "z = \\frac{d}{\\sigma/\\sqrt{n}}"},
+  {"label": "Two-sided p-value from a z statistic: p = 2 times [1 minus Phi of absolute z]", "tex": "p = 2\\,[1 - \\Phi(|z|)]"},
+  {"label": "Under the null hypothesis the p-value is uniform: p ~ Uniform(0, 1)", "tex": "H_0:\\ p \\sim \\mathrm{Uniform}(0,\\,1)"},
+  {"label": "Power of a two-sided z test: power = P(p < alpha given the alternative is true)", "tex": "\\text{power} = P(p < \\alpha \\mid \\text{alternative true})"}
+]
