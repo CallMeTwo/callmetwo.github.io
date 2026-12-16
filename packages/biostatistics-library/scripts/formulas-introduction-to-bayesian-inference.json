@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Bayes theorem: the posterior is proportional to the prior times the likelihood",
+    "tex": "\\text{posterior} \\;\\propto\\; \\text{prior} \\times \\text{likelihood}"
+  },
+  {
+    "label": "Posterior mean equals prior precision times prior mean plus data precision times data estimate divided by total precision",
+    "tex": "\\mu_{n} = \\dfrac{\\tau_{0}\\mu_{0} + \\tau_{D}\\hat{\\delta}}{\\tau_{0} + \\tau_{D}}"
+  },
+  {
+    "label": "Posterior precision equals prior precision plus data precision",
+    "tex": "\\tau_{n} = \\tau_{0} + \\tau_{D} = \\dfrac{1}{\\psi^{2}} + \\dfrac{1}{\\mathrm{SE}^{2}}"
+  },
+  {
+    "label": "Posterior probability the effect reaches the target equals Phi of the posterior mean minus the target divided by the posterior SD",
+    "tex": "\\mathrm{P}(\\delta \\geq 0.20 \\mid \\text{data}) = \\Phi\\!\\left(\\dfrac{\\mu_{n} - 0.20}{\\sigma_{n}}\\right)"
+  }
+]

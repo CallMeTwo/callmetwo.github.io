@@ -127,6 +127,7 @@ const availableTopicPages = new Set([
   'survival/generalized-estimating-equations',
   'survival/repeated-measurement',
   'survival/cox-proportional-hazards-model',
+  'practice/introduction-to-bayesian-inference',
   'practice/reproducible-workflows',
   'practice/event-monitoring-and-safety-surveillance',
   'describing-data/quantiles-and-the-interquartile-range',
