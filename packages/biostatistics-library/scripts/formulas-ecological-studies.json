@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Aggregate rate equals composition-weighted average of never-smoker and smoker rates",
+    "tex": "R_{j} = (1 - p_{j})\\,r_{0,j} + p_{j}\\,r_{1,j}"
+  },
+  {
+    "label": "Ecological slope regresses the aggregate rate on the smoking share",
+    "tex": "b = \\dfrac{\\sum_{j}\\left(p_{j}-\\bar{p}\\right)\\left(R_{j}-\\bar{R}\\right)}{\\sum_{j}\\left(p_{j}-\\bar{p}\\right)^{2}}"
+  },
+  {
+    "label": "Individual risk difference equals the smoker rate minus the never-smoker rate",
+    "tex": "\\mathrm{RD} = \\bar{r}_{1} - \\bar{r}_{0}"
+  },
+  {
+    "label": "Ecological slope equals individual effect plus baseline confounding shift",
+    "tex": "b = e + d"
+  }
+]
