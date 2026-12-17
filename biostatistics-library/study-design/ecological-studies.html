@@ -273,10 +273,10 @@
         let msg
         if (slope < 0 && rd > 0) {
           msg = 'SIGN REVERSAL: the regions say smoking PROTECTS (slope ' + fmt(slope, 4) + '), the people say it KILLS (individual RD ' + fmt(rd, 4) + ' \u2248 e = ' + fmt(e, 2) + '). The aggregate slope is e + d = ' + fmt(e + d, 4) + ' and d = ' + fmt(d, 2) + ' is doing the damage — districts whose populations smoke more have systematically LOWER baseline risk, and the across-group line tracks that composition, not the effect.'
-        } else if (Math.abs(d) < 0.025) {
-          msg = 'd \u2248 0: with no confounding shift the ecological slope (' + fmt(slope, 4) + ') is a FAIR estimate of the individual effect (e = ' + fmt(e, 2) + ', simulated RD ' + fmt(rd, 4) + '). The fallacy is NOT automatic — it needs a baseline shift to bite. But note: nothing in the aggregate data alone could have told you d = 0.'
         } else if (Math.abs(slope - (e + d)) > 0.10) {
           msg = 'Small-N noise: the exact slope is e + d = ' + fmt(e + d, 4) + ' but the four SIMULATED points fit ' + fmt(slope, 4) + ' — a gap of ' + fmt(Math.abs(slope - (e + d)), 4) + '. With only 4 regions of 200, sampling noise moves the whole line; individual RD stays near e (' + fmt(rd, 4) + ' vs ' + fmt(e, 2) + '). Report the scatter, not just the slope.'
+        } else if (Math.abs(d) < 0.025) {
+          msg = 'd \u2248 0: with no confounding shift the ecological slope (' + fmt(slope, 4) + ') is a FAIR estimate of the individual effect (e = ' + fmt(e, 2) + ', simulated RD ' + fmt(rd, 4) + '). The fallacy is NOT automatic — it needs a baseline shift to bite. But note: nothing in the aggregate data alone could have told you d = 0.'
         } else if (slope > e + 0.05) {
           msg = 'Amplification: d = ' + fmt(d, 2) + ' pushes the ecological slope (' + fmt(slope, 4) + ') ABOVE the individual effect (e = ' + fmt(e, 2) + ', simulated RD ' + fmt(rd, 4) + '). Baseline risk rises with the group’s smoking share, so the across-group line overstates the individual harm — b = e + d in the positive direction.'
         } else {
